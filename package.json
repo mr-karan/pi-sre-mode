@@ -38,10 +38,10 @@
     "prepublishOnly": "npm run typecheck && npm run smoke-test -- --public-only"
   },
   "peerDependencies": {
-    "@mariozechner/pi-coding-agent": "^0.57.0"
+    "@earendil-works/pi-coding-agent": "^0.74.0"
   },
   "devDependencies": {
-    "@mariozechner/pi-coding-agent": "^0.57.0",
+    "@earendil-works/pi-coding-agent": "^0.74.0",
     "typescript": "^5.9.2"
   },
   "pi": {

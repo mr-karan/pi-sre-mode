@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Migrated Pi SDK dependency from `@mariozechner/pi-coding-agent` to `@earendil-works/pi-coding-agent` `^0.74.0`.
+- Updated extension event usage for current Pi session lifecycle event names.
+
 ## 0.1.0
 
 Initial public release candidate.

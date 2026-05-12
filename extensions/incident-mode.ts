@@ -1,5 +1,5 @@
 import * as path from "node:path";
-import type { ExtensionAPI, ExtensionContext } from "@mariozechner/pi-coding-agent";
+import type { ExtensionAPI, ExtensionContext } from "@earendil-works/pi-coding-agent";
 import {
 	formatConnectorCheckResults,
 	mergeConnectorChecks,
@@ -139,14 +139,6 @@ export default function incidentMode(pi: ExtensionAPI) {
 
 	pi.on("session_tree", async (_event, ctx) => {
 		carryStateAcrossBranch(ctx, "tree navigation");
-	});
-
-	pi.on("session_fork", async (_event, ctx) => {
-		carryStateAcrossBranch(ctx, "fork");
-	});
-
-	pi.on("session_switch", async (_event, ctx) => {
-		restoreState(ctx);
 	});
 
 	pi.on("session_shutdown", async () => {
